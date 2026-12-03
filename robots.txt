@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://tree-service-in-saginaw-tx.netlify.app/sitemap.xml
